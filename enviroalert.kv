@@ -1,0 +1,33 @@
+BoxLayout:
+    orientation: 'vertical'
+    padding: 20
+    spacing: 10
+
+    Label:
+        text: 'Environmental Disaster Alert'
+        font_size: '20sp'
+        size_hint_y: None
+        height: 40
+
+    Spinner:
+        id: disaster
+        text: 'Select Disaster Type'
+        values: ['Flood', 'Earthquake', 'Fire', 'Landslide']
+
+    TextInput:
+        id: location
+        hint_text: 'Enter Location'
+        multiline: False
+
+    TextInput:
+        id: severity
+        hint_text: 'Severity Level (Low / Medium / High)'
+        multiline: False
+
+    Button:
+        text: 'Send Alert'
+        on_press: app.send_alert()
+
+    Label:
+        id: status
+        text: ''
